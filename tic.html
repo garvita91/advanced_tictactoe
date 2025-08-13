@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<title></title>
+	<link rel="stylesheet" href="tic.css">
+</head>
+<body>
+      
+      <header> <h2>Tic Tac Toe</h2> </header>
+
+      <!-- ------------------------------- front box section -------------------------------------->
+                                                                                                            
+                                                                        
+      <div  id="cover0">
+          <div id="front_box">
+                <p id="sel_player_text">select your opponent ... ! </p>
+            <div class="option">
+                  <div id="botplay" onclick="bot_play()">
+                        <img src="playwithbot.jpg">
+                        <div class="card"><h1 id="curvetext">
+                              <h1 class="he">Play against Bot</h1>
+                        </h1></div>
+                  </div>
+
+                  <div id="friendsplay" onclick="friends_play()">
+                        <img src="playwithfriend.jpg">
+                        <div class="card"><h1 id="curvetext">
+                              <h1 class="he">Play with a Friend</h1>
+                        </h1></div>
+
+                  </div>
+
+            </div>
+                
+          </div>
+     </div>
+
+
+     <!-- ------------------------------- esy medium hard box (EMH box) section -------------------------------------->
+                                                                                                            
+                                                                        
+      <div class="hidden" id="coverEMH">
+          <div id="front_box">
+                <p id="sel_player_text">Select toughness of game ... ! </p>
+            <div class="option_toughness">
+
+                  <div id="esybtn" onclick="easybtn()">
+                        <img src="bot3.png">
+                        <div class="card">
+                              <h1 class="he">EASY</h1>
+                              <p class="hess">The Bot here is little noob so this one is for beignners ..!</p>
+                        </div>
+                  </div>
+
+                  <div id="mediumbtn" onclick="mediumbtn()">
+                        <img src="bot2.png">
+                        <div class="card">
+                              <h1 class="he">MEDIUM</h1>
+                              <p class="hess">Be prudent in your moves as our this Bot is smart so it wont be easy for u to win ..!</p>
+                        </div>
+                  </div>
+
+                  <div id="hardbtn" onclick="hardbtn()">
+                        <img src="bot1.png">
+                        <div class="card">
+                              <h1 class="he">HARD</h1>
+                              <p class="hess">It's Impossible to beat our Blue-eyed Bot he's hyperintelligent try not to loose against him ..! </p>
+                        </div>
+                  </div>
+
+
+            </div>
+                
+          </div>
+     </div>
+
+
+
+      <!-- ------------------------------- centre box section ------------------------------------ -->
+	<div class="hidden" id="cover1">
+ 	    <div id="front_box">
+ 	    	    <p id="sel_player_text">Select which you want to be ? </p>
+            <div class="option">
+
+
+            	<div id="playerx" onclick="X_button()">
+                     <img src="playerX.jpg">
+                        <div class="card"><h1 id="curvetext">
+                              <h1 class="he">Player (X)</h1>
+                        </h1></div>     
+                  </div>
+
+
+ 	    	      <div id="playero" onclick="O_button()">
+                   <img src="playerO.png">
+                        <div class="card"><h1 id="curvetext">
+                              <h1 class="he">Player (O)</h1>
+                        </h1></div>
+                  </div>
+
+            </div>
+ 	    	    
+     </div>
+</div>
+     <!-- -------------------playboard section ------------------------->
+<div class="hidden" id="cover2" >
+      <div id="showturn">
+      	   <div id="turnshift_X"> X's Turn</div>
+      	    <div id="turnshift_O">O's Turn</div>
+      </div>
+      <div class="winshow" id="win_result">
+            <div>
+                  Matches won -
+            </div>
+            
+                   
+            <div>
+                  You - 0
+            </div>
+
+
+            <div>
+                  Bot - 0
+            </div>
+      </div>
+      <div id="playboard">
+      	    <div class="box hoveronbox"></div>
+      	    <div class="box hoveronbox"></div>
+      	    <div class="box hoveronbox"></div>
+      	    <div class="box hoveronbox"></div>
+      	    <div class="box hoveronbox"></div>
+      	    <div class="box hoveronbox"></div>
+      	    <div class="box hoveronbox"></div>
+      	    <div class="box hoveronbox"></div>
+      	    <div class="box hoveronbox"></div>
+      </div>
+</div>
+
+ <!-- -------------------resultbox section ------------------------->
+<div id="cover3" class="hidden">
+      <div id="result_box">
+            
+ 	    	   <div id="player_X_won_text"> <p id="result_text"> </p> </div>
+
+                <button id="replay"> Replay </button>
+ 	    	    <button id="mainmenu"> Main Menu </button>
+ 	    	    
+
+     </div>
+</div>
+      <!-- ----------------- -->
+  
+
+<script src="tic.js" ></script>
+  
+</body>
+</html>
